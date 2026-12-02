@@ -1,4 +1,11 @@
 Changelog
+### [6.0.48](https://github.com/simplesenseio/eslint-config-simplesense/compare/6.0.47...6.0.48) (2026-12-02)
+
+
+### Code Refactoring
+
+* adds .venv to ignores ([1d46553](https://github.com/simplesenseio/eslint-config-simplesense/commit/1d4655321980dd758bd1b6a733f67189fa87c78d))
+
 ### [6.0.47](https://github.com/simplesenseio/eslint-config-simplesense/compare/6.0.46...6.0.47) (2026-10-27)
 
 
