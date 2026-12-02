@@ -46,6 +46,7 @@ export default [
       '.git/',
       '.github/actions/',
       '.npm/',
+      '.venv/',
       'coverage/',
       'lib-cov/',
       'node_modules/',
